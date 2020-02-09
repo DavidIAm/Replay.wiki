@@ -2,11 +2,11 @@ This is a back end data system designed to deliver, at scale and volume, informa
 
 The data has some interesting characteristics.
 
-# mutation rate slow relative to query - delta:query ratio approaches 0 
-# graph structure - the overall shape is that of a graph
-# graph-directed inheritance - normalized attributes apply to children
-# normalized storage - each attribute is represented only change points in canonical data
-# highly denormalized delivery - delivered entry records have all attributes relevant represented
+1 mutation rate slow relative to query - delta:query ratio approaches 0 
+1 graph structure - the overall shape is that of a graph
+1 graph-directed inheritance - normalized attributes apply to children
+1 normalized storage - each attribute is represented only change points in canonical data
+1 highly denormalized delivery - delivered entry records have all attributes relevant represented
 
 There are several types of query that we have identified we will need to serve
 
